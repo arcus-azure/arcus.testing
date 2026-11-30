@@ -3,7 +3,8 @@
   <PropertyGroup>
     <OutputType>Exe</OutputType>
     <IsPackable>false</IsPackable>
-      <NoWarn>ARCUS;CA2007<!-- unit tests do not have a synchronization context, only sync 'hidden' as async --></NoWarn>
+    <UseMicrosoftTestingPlatformRunner>true</UseMicrosoftTestingPlatformRunner>
+    <NoWarn>ARCUS;CA2007<!-- unit tests do not have a synchronization context, only sync 'hidden' as async --></NoWarn>
   </PropertyGroup>
 
   <ItemGroup>
